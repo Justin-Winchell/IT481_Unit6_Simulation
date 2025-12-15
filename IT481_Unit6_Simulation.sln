@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IT481_Unit6_Simulation.Lib", "IT481_Unit6_Simulation.Lib\IT481_Unit6_Simulation.Lib.csproj", "{22B778D6-F0C6-42E9-935A-0A775B035654}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IT481_Unit6_Simulation.App", "IT481_Unit6_Simulation.App\IT481_Unit6_Simulation.App.csproj", "{E51C3F58-D80E-4CCA-B290-AB14C40CE11B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{22B778D6-F0C6-42E9-935A-0A775B035654}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22B778D6-F0C6-42E9-935A-0A775B035654}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22B778D6-F0C6-42E9-935A-0A775B035654}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22B778D6-F0C6-42E9-935A-0A775B035654}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E51C3F58-D80E-4CCA-B290-AB14C40CE11B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E51C3F58-D80E-4CCA-B290-AB14C40CE11B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E51C3F58-D80E-4CCA-B290-AB14C40CE11B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E51C3F58-D80E-4CCA-B290-AB14C40CE11B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83143ABD-21DA-4FB2-BAA0-8BE617F46115}
+	EndGlobalSection
+EndGlobal
